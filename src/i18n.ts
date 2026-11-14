@@ -156,8 +156,7 @@ const resources = {
       },
       messageThread: {
         noConversationSelectedTitle: 'कोई बातचीत नहीं चुनी गई',
-        noConversationSelectedDesc:
-          'अपने संग्रह को देखने के लिए साइडबार से एक चैट चुनें या एक नई एसएमएस बैकअप फ़ाइल अपलोड करें।',
+        noConversationSelectedDesc: 'अपने संग्रह को देखने के लिए साइडबार से एक चैट चुनें या एक नई एसएमएस बैकअप फ़ाइल अपलोड करें।',
         emptyConversationTitle: 'खाली बातचीत',
         emptyConversationDesc: 'इस बातचीत में कोई संदेश नहीं हैं।',
         attachmentLoading: 'अनुलग्नक {{name}} लोड हो रहा है...',
@@ -199,8 +198,7 @@ const resources = {
       },
       messageThread: {
         noConversationSelectedTitle: 'సంభాషణను ఎంచుకోలేదు',
-        noConversationSelectedDesc:
-          'మీ ఆర్కైవ్‌ను చూడటానికి సైడ్‌బార్ నుండి చాట్‌ను ఎంచుకోండి లేదా కొత్త SMS బ్యాకప్ ఫైల్‌ను అప్‌లోడ్ చేయండి.',
+        noConversationSelectedDesc: 'మీ ఆర్కైవ్‌ను చూడటానికి సైడ్‌బార్ నుండి చాట్‌ను ఎంచుకోండి లేదా కొత్త SMS బ్యాకప్ ఫైల్‌ను అప్‌లోడ్ చేయండి.',
         emptyConversationTitle: 'ఖాళీ సంభాషణ',
         emptyConversationDesc: 'ఈ సంభాషణలో సందేశాలు లేవు.',
         attachmentLoading: 'అటాచ్‌మెంట్ {{name}} లోడ్ అవుతోంది...',

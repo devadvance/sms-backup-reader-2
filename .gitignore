@@ -10,6 +10,10 @@ dist/
 dist-server/
 out-tsc/
 
+# cloudflare wrangler
+.wrangler/
+.dev.vars*
+
 # dependencies
 node_modules/
 

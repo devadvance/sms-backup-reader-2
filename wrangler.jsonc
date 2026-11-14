@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sms-backup-reader-2",
+  "compatibility_date": "2026-11-14",
+  // Static-only Worker: serve the Vite build output from Workers Static Assets.
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}

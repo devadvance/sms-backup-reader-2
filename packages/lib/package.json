@@ -13,7 +13,7 @@
     "vcard4-ts": "^0.4.1"
   },
   "devDependencies": {
-    "typescript": "^5.9.3",
-    "vitest": "^4.1.10"
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.0"
   }
 }

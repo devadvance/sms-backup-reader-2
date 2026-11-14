@@ -29,7 +29,7 @@ Access the live app at: [mattj.io/sms-backup-reader-2/](https://mattj.io/sms-bac
 # Install dependencies.
 npm install
 
-# Start local development server (http://localhost:3000/sms-backup-reader-2/).
+# Start local development server (http://localhost:3000/).
 npm run dev
 
 # Build for production.
@@ -37,6 +37,21 @@ npm run build
 
 # Preview production build locally.
 npm run preview
+```
+
+## Deployment
+
+The app is deployed as a static-assets-only [Cloudflare Worker](https://developers.cloudflare.com/workers/static-assets/) named `sms-backup-reader-2` using [Wrangler](https://developers.cloudflare.com/workers/wrangler/). Configuration lives in `wrangler.jsonc`, which serves the Vite build output in `dist/`.
+
+```shell
+# Authenticate with Cloudflare (first time only).
+npx wrangler login
+
+# Build and preview the app locally in the Workers runtime.
+npm run cf:dev
+
+# Build and deploy to Cloudflare.
+npm run deploy
 ```
 
 ## Verification and testing

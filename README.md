@@ -54,6 +54,17 @@ npm run cf:dev
 npm run deploy
 ```
 
+### Docker server deployment with GitHub Actions
+
+The `Docker Deploy` workflow also builds the Docker image, publishes it to GitHub Container Registry (GHCR), and deploys it to a Docker server over SSH. It runs on pushes to `main` or `master` and on tag pushes, after linting, tests, and the production build pass. Pull requests run the checks without publishing or deploying.
+
+Configure these values in the repository's `production` environment:
+
+* **Variables:** `SSH_HOST` (hostname or IP reachable from GitHub-hosted runners), `SSH_USER` (SSH account), and optionally `DOCKER_HOST_PORT` (defaults to `8081`).
+* **Secrets:** `SSH_PRIVATE_KEY` (private key authorized for that account) and `SSH_KNOWN_HOSTS` (the server's verified SSH host-key entry).
+
+The SSH account must be able to run Docker commands on the server. The server must allow SSH connections from GitHub-hosted runners, and the repository's GitHub Actions token must have access to the GHCR package. The workflow replaces the `sms-backup-reader` container and maps the configured host port to container port 80.
+
 ## Verification and testing
 
 ### Formatting
